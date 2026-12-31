@@ -7,7 +7,7 @@
 
 *New year, new dreams, new reasons to smile!*
 
-**[▶ Watch the full video](happy_new_year_2027.mp4)**
+
 
 </div>
 
